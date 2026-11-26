@@ -581,7 +581,7 @@ $age = $today->diff($dob)->y;
                         <div class="research-links">
                             <a href="assets/Interspeech25__KrishiVaani__Building_a_Robust_Conversational_Hindi_ASR_System_via_open_source_tooling_for_rapid_data_validation_and_verification-5.pdf" class="research-link"><i class="fas fa-file-pdf"></i> PDF</a>
                             <a href="google.com" class="research-link"><i class="fas fa-external-link-alt"></i> DOI</a>
-                            <a href="https://github.com/Kritarth123-prince/portfolio" class="research-link" target="_blank"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://github.com/kritarthranjan/portfolio" class="research-link" target="_blank"><i class="fab fa-github"></i> Code</a>
                         </div>
                     </div>
 
